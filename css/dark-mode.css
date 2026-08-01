@@ -1,0 +1,51 @@
+[data-theme="dark"] {
+    --bg-primary: #0a0a0f;
+    --bg-secondary: #14141e;
+    --bg-card: rgba(26, 26, 46, 0.7);
+    --bg-glass: rgba(20, 20, 30, 0.85);
+    --text-primary: #ffffff;
+    --text-secondary: #a0aec0;
+    --text-muted: #6b7a8f;
+    --border-glass: rgba(255, 255, 255, 0.06);
+}
+
+[data-theme="dark"] body {
+    background: var(--bg-primary);
+    color: var(--text-primary);
+}
+
+[data-theme="dark"] .navbar {
+    background: rgba(10, 10, 15, 0.7);
+    border-bottom: 1px solid var(--border-glass);
+}
+
+[data-theme="dark"] .navbar.scrolled {
+    background: rgba(10, 10, 15, 0.92);
+}
+
+[data-theme="dark"] .service-card {
+    background: var(--bg-card);
+    border-color: var(--border-glass);
+}
+
+[data-theme="dark"] .quote-box {
+    background: var(--bg-glass);
+    border-color: var(--border-glass);
+}
+
+[data-theme="dark"] .footer {
+    background: var(--bg-secondary);
+    border-color: var(--border-glass);
+}
+
+[data-theme="dark"] .stats-section {
+    background: var(--bg-secondary);
+}
+
+[data-theme="dark"] .services-section {
+    background: var(--bg-primary);
+}
+
+[data-theme="dark"] .quote-section {
+    background: var(--bg-secondary);
+}

@@ -1,0 +1,482 @@
+/* ============================================ */
+/* EDUCATION PAGE - Styles */
+/* ============================================ */
+
+/* ============================================ */
+/* EDUCATION HERO */
+/* ============================================ */
+
+.education-hero {
+    padding: 140px 0 60px;
+    position: relative;
+    z-index: 1;
+    background: var(--bg-primary);
+}
+
+.education-hero-content {
+    text-align: center;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.education-title {
+    font-size: clamp(3rem, 6vw, 5rem);
+    font-weight: 800;
+    line-height: 1.15;
+    letter-spacing: -0.02em;
+    margin-bottom: 16px;
+}
+
+.education-subtitle {
+    font-size: 1.2rem;
+    color: var(--text-secondary);
+    line-height: 1.8;
+}
+
+/* ============================================ */
+/* EDUCATION TIMELINE */
+/* ============================================ */
+
+.education-timeline-section {
+    padding: 40px 0 80px;
+    position: relative;
+    z-index: 1;
+}
+
+.timeline-wrapper {
+    position: relative;
+    max-width: 850px;
+    margin: 0 auto;
+    padding: 20px 0;
+}
+
+.timeline-wrapper::before {
+    content: '';
+    position: absolute;
+    left: 32px;
+    top: 40px;
+    bottom: 40px;
+    width: 3px;
+    background: var(--border-glass);
+    border-radius: 100px;
+}
+
+.timeline-item {
+    position: relative;
+    padding: 0 0 50px 85px;
+    opacity: 0;
+    transform: translateY(30px);
+    transition: all 0.8s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.timeline-item.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.timeline-item:last-child {
+    padding-bottom: 0;
+}
+
+.timeline-dot {
+    position: absolute;
+    left: 18px;
+    top: 4px;
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    background: var(--accent-gradient);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 2;
+    box-shadow: 0 0 30px rgba(74, 158, 255, 0.2);
+}
+
+.dot-icon {
+    font-size: 14px;
+}
+
+.timeline-line {
+    position: absolute;
+    left: 32px;
+    top: 36px;
+    width: 3px;
+    height: calc(100% - 32px);
+    background: var(--border-glass);
+    border-radius: 100px;
+}
+
+.timeline-item:last-child .timeline-line {
+    display: none;
+}
+
+.timeline-card {
+    padding: 28px 32px;
+    border-radius: var(--radius-md);
+    background: var(--bg-card);
+    border: 1px solid var(--border-glass);
+    transition: all 0.5s cubic-bezier(0.34, 1.56, 0.64, 1);
+    position: relative;
+    overflow: hidden;
+}
+
+.timeline-card:hover {
+    transform: translateX(8px);
+    border-color: rgba(74, 158, 255, 0.2);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.15);
+}
+
+.timeline-card-glow {
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background: radial-gradient(circle at center, rgba(74, 158, 255, 0.03), transparent 70%);
+    opacity: 0;
+    transition: opacity 0.6s ease;
+    pointer-events: none;
+}
+
+.timeline-card:hover .timeline-card-glow {
+    opacity: 1;
+}
+
+.timeline-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 8px;
+}
+
+.timeline-year {
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: var(--accent-blue);
+}
+
+.timeline-badge {
+    font-size: 0.7rem;
+    font-weight: 600;
+    padding: 3px 14px;
+    border-radius: 100px;
+    background: rgba(74, 158, 255, 0.1);
+    color: var(--accent-blue);
+}
+
+.timeline-badge.in-progress {
+    background: rgba(34, 211, 238, 0.1);
+    color: var(--accent-cyan);
+}
+
+.timeline-title {
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: var(--text-primary);
+    margin-bottom: 2px;
+}
+
+.timeline-institute {
+    font-size: 0.9rem;
+    color: var(--text-secondary);
+    margin-bottom: 10px;
+}
+
+.timeline-desc {
+    font-size: 0.9rem;
+    color: var(--text-secondary);
+    line-height: 1.7;
+    margin-bottom: 12px;
+}
+
+.timeline-skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+
+.edu-tag {
+    display: inline-block;
+    font-size: 0.65rem;
+    font-weight: 500;
+    padding: 3px 12px;
+    border-radius: 100px;
+    background: rgba(74, 158, 255, 0.06);
+    color: var(--accent-blue);
+    border: 1px solid rgba(74, 158, 255, 0.06);
+    transition: all 0.3s ease;
+}
+
+.edu-tag:hover {
+    background: rgba(74, 158, 255, 0.12);
+    transform: translateY(-2px);
+}
+
+/* ============================================ */
+/* EDUCATION STATS */
+/* ============================================ */
+
+.education-stats-section {
+    padding: 60px 0 80px;
+    background: var(--bg-secondary);
+    position: relative;
+    z-index: 1;
+}
+
+.edu-stats-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 24px;
+    margin-top: 48px;
+}
+
+.edu-stat-card {
+    padding: 30px 20px;
+    text-align: center;
+    border-radius: var(--radius-lg);
+    background: var(--bg-card);
+    border: 1px solid var(--border-glass);
+    transition: all 0.5s cubic-bezier(0.34, 1.56, 0.64, 1);
+    position: relative;
+    overflow: hidden;
+    opacity: 0;
+    transform: translateY(30px);
+}
+
+.edu-stat-card.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.edu-stat-card:hover {
+    transform: translateY(-10px);
+    border-color: rgba(74, 158, 255, 0.2);
+    box-shadow: 0 12px 48px rgba(0, 0, 0, 0.15);
+}
+
+.edu-stat-number {
+    display: block;
+    font-size: 3rem;
+    font-weight: 800;
+    background: var(--accent-gradient);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    margin-bottom: 4px;
+}
+
+.edu-stat-label {
+    font-size: 0.9rem;
+    color: var(--text-secondary);
+}
+
+.edu-stat-icon {
+    font-size: 2rem;
+    margin-top: 8px;
+    opacity: 0.2;
+    display: block;
+}
+
+/* ============================================ */
+/* CTA SECTION */
+/* ============================================ */
+
+.cta-section {
+    padding: 80px 0;
+    background: var(--bg-primary);
+    position: relative;
+    z-index: 1;
+}
+
+.cta-box {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 60px 48px;
+    text-align: center;
+    border-radius: var(--radius-lg);
+    background: var(--bg-glass);
+    backdrop-filter: blur(16px);
+    border: 1px solid var(--border-glass);
+    position: relative;
+    overflow: hidden;
+    transition: all 0.5s cubic-bezier(0.34, 1.56, 0.64, 1);
+    opacity: 0;
+    transform: translateY(30px);
+}
+
+.cta-box.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.cta-box:hover {
+    transform: scale(1.01);
+    border-color: rgba(74, 158, 255, 0.15);
+}
+
+.cta-glow {
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background: radial-gradient(circle at center, rgba(74, 158, 255, 0.04), transparent 70%);
+    pointer-events: none;
+}
+
+.cta-title {
+    font-size: clamp(2rem, 4vw, 3rem);
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.cta-desc {
+    font-size: 1.1rem;
+    color: var(--text-secondary);
+    margin-bottom: 24px;
+}
+
+/* ============================================ */
+/* RESPONSIVE */
+/* ============================================ */
+
+@media (max-width: 992px) {
+    .edu-stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+    }
+    
+    .timeline-wrapper::before {
+        left: 24px;
+    }
+    
+    .timeline-item {
+        padding: 0 0 40px 70px;
+    }
+    
+    .timeline-dot {
+        left: 10px;
+        width: 28px;
+        height: 28px;
+    }
+    
+    .timeline-dot .dot-icon {
+        font-size: 12px;
+    }
+    
+    .timeline-line {
+        left: 24px;
+    }
+}
+
+@media (max-width: 768px) {
+    .timeline-card {
+        padding: 20px 22px;
+    }
+    
+    .timeline-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 6px;
+    }
+    
+    .timeline-year {
+        font-size: 0.8rem;
+    }
+    
+    .timeline-title {
+        font-size: 1.1rem;
+    }
+    
+    .timeline-institute {
+        font-size: 0.85rem;
+    }
+    
+    .timeline-desc {
+        font-size: 0.85rem;
+    }
+}
+
+@media (max-width: 576px) {
+    .education-hero {
+        padding: 100px 0 40px;
+    }
+    
+    .education-title {
+        font-size: 2.2rem;
+    }
+    
+    .timeline-wrapper::before {
+        left: 16px;
+    }
+    
+    .timeline-item {
+        padding: 0 0 30px 50px;
+    }
+    
+    .timeline-dot {
+        left: 2px;
+        width: 24px;
+        height: 24px;
+    }
+    
+    .timeline-dot .dot-icon {
+        font-size: 10px;
+    }
+    
+    .timeline-line {
+        left: 16px;
+        top: 28px;
+    }
+    
+    .timeline-card {
+        padding: 16px 18px;
+    }
+    
+    .timeline-title {
+        font-size: 1rem;
+    }
+    
+    .timeline-institute {
+        font-size: 0.8rem;
+    }
+    
+    .timeline-desc {
+        font-size: 0.8rem;
+    }
+    
+    .timeline-skills {
+        gap: 4px;
+    }
+    
+    .edu-tag {
+        font-size: 0.55rem;
+        padding: 2px 8px;
+    }
+    
+    .edu-stats-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 12px;
+    }
+    
+    .edu-stat-number {
+        font-size: 2rem;
+    }
+    
+    .edu-stat-label {
+        font-size: 0.75rem;
+    }
+    
+    .edu-stat-icon {
+        font-size: 1.5rem;
+    }
+    
+    .cta-box {
+        padding: 32px 20px;
+    }
+    
+    .cta-title {
+        font-size: 1.6rem;
+    }
+}
